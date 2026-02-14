@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gini Entropy Calculator</title>
+</head>
+<body>
+
+<h2>Gini & Entropy Calculator</h2>
+
+<form method="post" action="result/">
+    {% csrf_token %}
+
+    YES: <input type="number" name="yes" required><br><br>
+    NO: <input type="number" name="no" required><br><br>
+
+    <button type="submit">Calculate</button>
+</form>
+
+</body>
+</html>
